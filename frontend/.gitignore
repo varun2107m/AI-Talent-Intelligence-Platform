@@ -1,14 +1,30 @@
-node_modules/
-.env
+# OS
 .DS_Store
 
-backend/node_modules/
+# Env files
+.env
 backend/.env
-backend/uploads/
-backend/data/*.json
+frontend/.env
 
+# Node modules
+node_modules/
+backend/node_modules/
 frontend/node_modules/
+
+# Build output
 frontend/dist/
 
+# Firebase
+frontend/.firebase/
 .firebase/
 .firebasehosting.*
+
+# Uploads & temp files
+backend/uploads/
+
+# Local data
+backend/data/*.json
+
+# Logs
+*.log
+npm-debug.log*
